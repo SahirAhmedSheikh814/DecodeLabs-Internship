@@ -1,0 +1,12 @@
+# Don't copy these into the Docker image / Hugging Face build
+__pycache__/
+*.pyc
+*.db
+positivus.db
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

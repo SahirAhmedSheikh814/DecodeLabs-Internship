@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Positivus - Digital Marketing Agency that helps businesses grow and succeed online through SEO, PPC, social media marketing, and content creation."/>
+  <meta name="keywords" content="digital marketing, SEO, PPC, social media marketing, content creation"/>
+  <meta property="og:title" content="Positivus - Digital Marketing Agency"/>
+  <meta property="og:description" content="We help businesses grow and succeed online."/>
+  <title>Positivus - Digital Marketing Agency</title>
+
+  <!-- Google Fonts: Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVBAR
+       ============================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <!-- Replace src with your black icon logo, e.g. src="assets/Logo-Icon.png" -->
+        <img class="logo-icon" src="assets/Logo-Icon.png" alt="" onerror="this.style.display='none'"/>
+        Positivus
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#">Use Cases</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn-outline nav-cta">Request a quote</a>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =============================================
+       MOBILE NAV OVERLAY
+       ============================================= -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <!-- Close button inside the overlay -->
+    <button class="mobile-close-btn" id="mobileClose" aria-label="Close navigation menu">&#x2715;</button>
+    <a href="#about">About us</a>
+    <a href="#services">Services</a>
+    <a href="#">Use Cases</a>
+    <a href="#">Pricing</a>
+    <a href="#">Blog</a>
+    <a href="#contact" class="btn btn-green" style="margin-top: 10px; padding: 16px 40px;">Request a quote</a>
+  </nav>
+
+  <main>
+    <!-- =============================================
+         HERO
+         ============================================= -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Navigating the digital landscape for success</h1>
+          <p>Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.</p>
+          <a href="#contact" class="btn btn-dark">Book a consultation</a>
+        </div>
+
+        <div class="hero-visual">
+          <!--
+            REPLACE with your actual illustration:
+            <img src="assets/hero-illustration.png" alt="Digital marketing illustration"/>
+          -->
+          <img
+            src="assets/main-hero-Illustration.png"
+            alt="Digital marketing illustration"
+            width="600"
+            height="515"
+            onerror="this.style.display='none'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         BRAND LOGOS — Marquee
+         ============================================= -->
+    <div class="brands" role="region" aria-label="Trusted by our clients">
+      <div class="marquee-wrapper">
+        <div class="marquee-track" aria-hidden="true">
+          <!-- Group 1 -->
+          <div class="brand-group">
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <path d="M15 5C9.48 5 5 9.48 5 15s4.48 10 10 10 10-4.48 10-10S20.52 5 15 5z" fill="#FF9900"/>
+                <path d="M11 14c1.2-2 3.5-2.8 5.5-2.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M19 18c-1 .6-2.2 1-3.2 1-2.5 0-4.5-2-4.5-4.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              amazon
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <circle cx="15" cy="15" r="11" fill="#EA4C89"/>
+                <path d="M11 19.5c1.6-2.5 4-5.5 8.5-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="19" cy="11" r="3" fill="#fff"/>
+              </svg>
+              Dribbble
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <rect x="4" y="4" width="22" height="22" rx="6" fill="#FF7A59"/>
+                <path d="M14 9v12M10 15h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+              HubSpot
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <rect x="4" y="4" width="22" height="22" rx="6" fill="#191A23"/>
+                <rect x="9" y="9" width="12" height="12" rx="3" fill="#fff"/>
+              </svg>
+              Notion
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <rect x="4" y="4" width="22" height="22" rx="4" fill="#E50914"/>
+                <path d="M10 10l5 5-5 5M20 15H15" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+              NETFLIX
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+                <rect x="4" y="10" width="22" height="13" rx="5" fill="#2D8CFF"/>
+                <circle cx="10" cy="17" r="3" fill="#fff"/>
+                <circle cx="20" cy="17" r="3" fill="#fff"/>
+              </svg>
+              zoom
+            </div>
+          </div>
+          <!-- Group 2 (duplicate for seamless loop) -->
+          <div class="brand-group" aria-hidden="true">
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 5C9.48 5 5 9.48 5 15s4.48 10 10 10 10-4.48 10-10S20.52 5 15 5z" fill="#FF9900"/><path d="M11 14c1.2-2 3.5-2.8 5.5-2.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/><path d="M19 18c-1 .6-2.2 1-3.2 1-2.5 0-4.5-2-4.5-4.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>
+              amazon
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><circle cx="15" cy="15" r="11" fill="#EA4C89"/><path d="M11 19.5c1.6-2.5 4-5.5 8.5-6.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="19" cy="11" r="3" fill="#fff"/></svg>
+              Dribbble
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="4" y="4" width="22" height="22" rx="6" fill="#FF7A59"/><path d="M14 9v12M10 15h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+              HubSpot
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="4" y="4" width="22" height="22" rx="6" fill="#191A23"/><rect x="9" y="9" width="12" height="12" rx="3" fill="#fff"/></svg>
+              Notion
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="4" y="4" width="22" height="22" rx="4" fill="#E50914"/><path d="M10 10l5 5-5 5M20 15H15" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+              NETFLIX
+            </div>
+            <div class="brand-item">
+              <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><rect x="4" y="10" width="22" height="13" rx="5" fill="#2D8CFF"/><circle cx="10" cy="17" r="3" fill="#fff"/><circle cx="20" cy="17" r="3" fill="#fff"/></svg>
+              zoom
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =============================================
+         SERVICES
+         ============================================= -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Services</h2>
+          <p class="s-desc">At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include:</p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- ── Card 1: Search Engine Optimization  (gray bg) ── -->
+          <div class="service-card s-gray">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-seo.png" alt="SEO illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Search engine</span><br>
+                <span class="name-hl">optimization</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-dark">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-card-SEO-Illustration.png" alt="SEO illustration" onerror="this.style.display='none'"/>
+          </div>
+
+          <!-- ── Card 2: Pay-per-click Advertising  (green bg) ── -->
+          <div class="service-card s-green">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-ppc.png" alt="PPC illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Pay-per-click</span><br>
+                <span class="name-hl">advertising</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-dark">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-card-Pay-per-click-advertising-Illustration.png" alt="PPC illustration" onerror="this.style.display='none'"/>
+          </div>
+
+          <!-- ── Card 3: Social Media Marketing  (dark bg) ── -->
+          <div class="service-card s-dark">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-social.png" alt="Social Media illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Social Media</span><br>
+                <span class="name-hl">Marketing</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-light">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-card-Social-Media-Marketing-Illustration.png" alt="Social Media illustration" onerror="this.style.display='none'"/>
+          </div>
+
+          <!-- ── Card 4: Email Marketing  (gray bg) ── -->
+          <div class="service-card s-gray">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-email.png" alt="Email Marketing illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Email</span><br>
+                <span class="name-hl">Marketing</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-dark">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-card-Email Marketing-Illustration-.png" alt="Email Marketing illustration" onerror="this.style.display='none'"/>
+          </div>
+
+          <!-- ── Card 5: Content Creation  (green bg) ── -->
+          <div class="service-card s-green">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-content.png" alt="Content Creation illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Content</span><br>
+                <span class="name-hl">Creation</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-dark">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-card-Content-creation-Illustration.png" alt="Content Creation illustration" onerror="this.style.display='none'"/>
+          </div>
+
+          <!-- ── Card 6: Analytics and Tracking  (dark bg) ── -->
+          <div class="service-card s-dark">
+            <!--
+              Replace with: <img class="svc-img" src="assets/service-analytics.png" alt="Analytics illustration"/>
+            -->
+            <div class="card-bottom">
+              <div class="service-name">
+                <span class="name-hl">Analytics and</span><br>
+                <span class="name-hl">Tracking</span>
+              </div>
+              <a href="#" class="learn-link">
+                <span class="arrow-circ arrow-light">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                Learn more
+              </a>
+            </div>
+            <img class="svc-img" src="assets/Service-Card-Analytics and Training-Illustration.png" alt="Analytics illustration" onerror="this.style.display='none'"/>
+          </div>
+
+        </div><!-- /services-grid -->
+      </div>
+    </section>
+
+    <!-- =============================================
+         CTA — "Let's make things happen"
+         ============================================= -->
+    <section class="cta-section" id="cta">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-text">
+            <h3>Let's make things happen</h3>
+            <p>Contact us today to learn more about how our digital marketing services can help your business grow and succeed online.</p>
+            <a href="#contact" class="btn btn-dark">Get your free proposal</a>
+          </div>
+          <div class="cta-illus" aria-hidden="true">
+            <!--
+              Replace with: <img src="assets/cta-illustration.png" alt=""/>
+            -->
+            <img
+              src="assets/Get your free Proposal Button Illustration.png"
+              alt=""
+              onerror="this.style.display='none'"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         CASE STUDIES
+         ============================================= -->
+    <section class="case-studies-section" id="about">
+      <div class="case-studies-inner">
+        <div class="section-intro">
+          <h2 class="s-badge">Case Studies</h2>
+          <p class="s-desc light">Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+        </div>
+        <div class="cases-grid">
+          <div class="case-item">
+            <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M4 11h14M11 5l6 6-6 6" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <div class="case-item">
+            <p>For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M4 11h14M11 5l6 6-6 6" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <div class="case-item">
+            <p>For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+                <path d="M4 11h14M11 5l6 6-6 6" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         WORKING PROCESS
+         ============================================= -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Our Working Process</h2>
+          <p class="s-desc">Step-by-Step Guide to Achieving Your Business Goals</p>
+        </div>
+
+        <div class="acc-list">
+
+          <div class="acc-item">
+            <button class="acc-head active" aria-expanded="true">
+              <div class="acc-head-left">
+                <span class="acc-num">01</span>
+                <span class="acc-title">Consultation</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body open">
+              <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">02</span>
+                <span class="acc-title">Research and Strategy Development</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We conduct thorough research on your industry, competitors, and target market to develop a comprehensive strategy that aligns with your business objectives and maximizes your marketing ROI.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">03</span>
+                <span class="acc-title">Implementation</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>Our team executes the developed strategy, implementing all marketing initiatives across various channels while ensuring consistency and quality in every aspect of the campaign.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">04</span>
+                <span class="acc-title">Monitoring and Optimization</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We continuously monitor campaign performance, analyze data, and make data-driven optimizations to improve results and ensure your marketing efforts are delivering the best possible outcomes.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">05</span>
+                <span class="acc-title">Reporting and Communication</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>Regular reporting and transparent communication keep you informed about campaign progress, key metrics, and insights, ensuring you're always aware of how your marketing investments are performing.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">06</span>
+                <span class="acc-title">Continual Improvement</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We believe in continuous improvement, regularly reviewing and refining our strategies based on performance data and market changes to ensure long-term success and growth for your business.</p>
+            </div>
+          </div>
+
+        </div><!-- /acc-list -->
+      </div>
+    </section>
+
+    <!-- =============================================
+         TEAM
+         ============================================= -->
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Team</h2>
+          <p class="s-desc">Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+        </div>
+
+        <div class="team-grid">
+
+          <!-- Team Member 1 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <!--
+                Replace with: <img class="team-avatar" src="assets/team/john-smith.png" alt="John Smith"/>
+              -->
+              <img
+                class="team-avatar"
+                src="assets/John Smith Picture.png"
+                alt="John Smith"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23B9FF66\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23191A23\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23191A23\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>John Smith</h3>
+                <p>CEO and Founder</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="John Smith on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy</p>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <img
+                class="team-avatar"
+                src="assets/Jane Doe Picture.png"
+                alt="Jane Doe"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23191A23\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23B9FF66\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23B9FF66\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>Jane Doe</h3>
+                <p>Director of Operations</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="Jane Doe on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">7+ years of experience in project management and team leadership. Strong organizational and communication skills</p>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <img
+                class="team-avatar"
+                src="assets/Micheal Brown Picture.png"
+                alt="Michael Brown"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23F3F3F3\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23191A23\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23191A23\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>Michael Brown</h3>
+                <p>Senior SEO Specialist</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="Michael Brown on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization</p>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <img
+                class="team-avatar"
+                src="assets/Emily Johnson Picture.png"
+                alt="Emily Johnson"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23B9FF66\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23191A23\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23191A23\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>Emily Johnson</h3>
+                <p>PPC Manager</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="Emily Johnson on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis</p>
+          </div>
+
+          <!-- Team Member 5 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <img
+                class="team-avatar"
+                src="assets/Brian Williams Picture.png"
+                alt="Brian Williams"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23191A23\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23fff\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23fff\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>Brian Williams</h3>
+                <p>Social Media Specialist</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="Brian Williams on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement</p>
+          </div>
+
+          <!-- Team Member 6 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <img
+                class="team-avatar"
+                src="assets/Sarah Kim Picture.png"
+                alt="Sarah Kim"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'105\' height=\'105\'%3E%3Crect width=\'105\' height=\'105\' fill=\'%23F3F3F3\'/%3E%3Ccircle cx=\'52\' cy=\'40\' r=\'20\' fill=\'%23B9FF66\'/%3E%3Cellipse cx=\'52\' cy=\'82\' rx=\'28\' ry=\'22\' fill=\'%23191A23\'/%3E%3C/svg%3E'"
+              />
+              <div class="team-info">
+                <h3>Sarah Kim</h3>
+                <p>Content Creator</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="Sarah Kim on LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries</p>
+          </div>
+
+        </div><!-- /team-grid -->
+
+        <div class="team-see-all">
+          <a href="#" class="btn btn-outline">See all team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         TESTIMONIALS
+         ============================================= -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-inner">
+        <div class="section-intro">
+          <h2 class="s-badge">Testimonials</h2>
+          <p class="s-desc light">Hear from Our Satisfied Clients: Read Our Testimonials to Learn More about Our Digital Marketing Services</p>
+        </div>
+
+        <div class="t-slider-wrap">
+          <div class="t-slider" id="tSlider">
+
+            <div class="t-card">
+              <div class="t-quote" aria-hidden="true">&ldquo;</div>
+              <p class="t-text">We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence.</p>
+              <p class="t-name">John Smith</p>
+              <p class="t-role">Marketing Director at XYZ Corp</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote" aria-hidden="true">&ldquo;</div>
+              <p class="t-text">Positivus completely transformed our digital strategy. Their SEO expertise brought us to the first page of Google for our most important keywords. The ROI has been exceptional and their communication throughout the entire process has been outstanding.</p>
+              <p class="t-name">Sarah Johnson</p>
+              <p class="t-role">CEO at TechStart Solutions</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote" aria-hidden="true">&ldquo;</div>
+              <p class="t-text">The social media campaigns Positivus created for us exceeded all expectations. Our follower count doubled within three months and our engagement rates are through the roof. Their creative approach to content marketing is truly innovative and forward-thinking.</p>
+              <p class="t-name">Michael Chen</p>
+              <p class="t-role">Head of Marketing at RetailBrand</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote" aria-hidden="true">&ldquo;</div>
+              <p class="t-text">Working with Positivus has been a game-changer for our e-commerce business. Their PPC campaigns reduced our cost-per-acquisition by 40% while increasing conversions. I can't recommend them enough for any business serious about digital growth.</p>
+              <p class="t-name">Amanda Torres</p>
+              <p class="t-role">E-commerce Director at ShopNow</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote" aria-hidden="true">&ldquo;</div>
+              <p class="t-text">The content creation team at Positivus really understands our brand voice and industry. Every piece of content they produce resonates with our audience and drives meaningful engagement. They have become an indispensable part of our marketing strategy.</p>
+              <p class="t-name">David Park</p>
+              <p class="t-role">Brand Manager at InnovateCo</p>
+            </div>
+
+          </div><!-- /t-slider -->
+        </div><!-- /t-slider-wrap -->
+
+        <div class="t-controls">
+          <button class="t-btn" id="tPrev" aria-label="Previous testimonial">&#8592;</button>
+          <div class="t-dots" id="tDots" role="tablist" aria-label="Testimonial slides"></div>
+          <button class="t-btn" id="tNext" aria-label="Next testimonial">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         CONTACT
+         ============================================= -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Contact Us</h2>
+          <p class="s-desc">Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+        </div>
+
+        <div class="contact-box">
+          <!-- LEFT: Form -->
+          <div class="contact-form-side">
+            <!-- Radio tabs -->
+            <div class="contact-radios" role="group" aria-label="Contact type">
+              <label class="radio-wrap">
+                <input type="radio" name="contactType" value="sayHi" checked/>
+                <span class="radio-custom" aria-hidden="true"></span>
+                Say Hi
+              </label>
+              <label class="radio-wrap">
+                <input type="radio" name="contactType" value="getQuote"/>
+                <span class="radio-custom" aria-hidden="true"></span>
+                Get a Quote
+              </label>
+            </div>
+
+            <!-- Form -->
+            <form id="contactForm" novalidate>
+              <div class="form-field">
+                <label for="contactName">Name</label>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  placeholder="Name"
+                  autocomplete="name"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactEmail">Email <span style="color:#999">*</span></label>
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  placeholder="Email"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contactMessage">Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark form-submit">Send Message</button>
+            </form>
+          </div><!-- /contact-form-side -->
+
+          <!-- RIGHT: Illustration -->
+          <div class="contact-illus-side" aria-hidden="true">
+            <!--
+              Replace with: <img src="assets/contact-illustration.png" alt=""/>
+            -->
+            <img
+              src="assets/Contact Form Illustration.png"
+              alt=""
+              onerror="this.style.display='none'"
+            />
+          </div>
+        </div><!-- /contact-box -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer" role="contentinfo">
+
+    <div class="footer-top">
+      <a href="#home" class="footer-logo">
+        <!-- Replace src with your white icon logo, e.g. src="assets/Logo-Icon-White.png" -->
+        <img class="logo-icon" src="assets/Logo-Icon-White.png" alt="" onerror="this.style.display='none'"/>
+        Positivus
+      </a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About us</a>
+        <a href="#services">Services</a>
+        <a href="#">Use Cases</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/sahirahmedsheikh/" class="soc-icon" aria-label="LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://x.com/SahirAhmed980" class="soc-icon" aria-label="Twitter / X">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/sahirahmedsheikh" class="soc-icon" aria-label="Facebook">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <hr class="footer-divider"/>
+
+    <div class="footer-mid">
+      <div class="footer-contact-info">
+        <h4>Contact us:</h4>
+        <p>
+          Email: info@positivus.com<br>
+          Phone: 555-567-8901<br>
+          Address: 1234 Main St<br>
+          Moonstone City, Stardust State 12345
+        </p>
+      </div>
+
+      <div class="footer-subscribe">
+        <h4>Subscribe to news</h4>
+        <div class="sub-form">
+          <input
+            class="sub-input"
+            id="subInput"
+            type="email"
+            placeholder="Email"
+            aria-label="Email address for newsletter"
+          />
+          <button class="sub-btn" id="subBtn" type="button">Subscribe to news</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Positivus. All Rights Reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

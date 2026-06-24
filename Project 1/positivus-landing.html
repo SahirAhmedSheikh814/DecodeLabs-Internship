@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Positivus - Digital Marketing Agency. We help businesses grow and succeed online through SEO, PPC, social media marketing, and content creation."/>
+  <meta name="keywords" content="digital marketing, SEO, PPC, social media marketing, content creation"/>
+  <title>Positivus - Digital Marketing Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    /* ========== RESET ========== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      color: #191A23;
+      background: #fff;
+      overflow-x: hidden;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; border: none; outline: none; }
+    input, textarea { font-family: inherit; }
+
+    /* ========== VARIABLES ========== */
+    :root {
+      --green: #B9FF66;
+      --dark: #191A23;
+      --dark2: #292A32;
+      --white: #ffffff;
+      --gray: #F3F3F3;
+      --border: 1px solid #191A23;
+      --shadow: 0 5px 0 #191A23;
+      --r-xl: 45px;
+      --r-md: 14px;
+      --r-sm: 7px;
+      --max-w: 1240px;
+      --sp: 140px;
+    }
+
+    /* ========== CONTAINER ========== */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    /* ========== SECTION INTRO ========== */
+    .section-intro {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      margin-bottom: 80px;
+      flex-wrap: wrap;
+    }
+    .s-badge {
+      display: inline-block;
+      background: var(--green);
+      border-radius: var(--r-sm);
+      padding: 3px 8px;
+      font-size: 40px;
+      font-weight: 500;
+      line-height: 1.3;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .s-badge.white-badge { background: var(--white); }
+    .section-intro .s-desc {
+      font-size: 18px;
+      max-width: 580px;
+      line-height: 1.6;
+    }
+    .section-intro .s-desc.light { color: #fff; }
+
+    /* ========== BUTTONS ========== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px 35px;
+      border-radius: var(--r-md);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      border: none;
+    }
+    .btn-dark { background: var(--dark); color: #fff; }
+    .btn-dark:hover { background: var(--green); color: var(--dark); }
+    .btn-outline { background: transparent; color: var(--dark); border: 1px solid var(--dark); }
+    .btn-outline:hover { background: var(--dark); color: #fff; }
+    .btn-green { background: var(--green); color: var(--dark); }
+    .btn-green:hover { background: var(--dark); color: #fff; }
+    .btn-white { background: #fff; color: var(--dark); }
+    .btn-white:hover { background: var(--green); }
+
+    /* ========== NAVBAR ========== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 1000;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(25,26,35,0.08);
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--dark);
+      flex-shrink: 0;
+      letter-spacing: -0.5px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+    .nav-links a {
+      font-size: 20px;
+      color: var(--dark);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: rgba(25,26,35,0.35);
+      transition: text-decoration-color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active { text-decoration-color: var(--dark); }
+    .nav-cta { flex-shrink: 0; }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      background: none;
+      border: none;
+      padding: 5px;
+      z-index: 2200;
+      position: relative;
+    }
+    .hamburger span {
+      display: block;
+      width: 28px;
+      height: 2px;
+      background: var(--dark);
+      transition: all 0.3s ease;
+      transform-origin: center;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+    /* ========== MOBILE NAV ========== */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--dark);
+      z-index: 2000;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 36px;
+      padding: 40px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      color: #fff;
+      font-size: 28px;
+      font-weight: 500;
+      text-align: center;
+      transition: color 0.2s;
+    }
+    .mobile-nav a:hover { color: var(--green); }
+    .mobile-nav .btn-green { color: var(--dark); font-size: 20px; }
+
+    /* ========== HERO ========== */
+    .hero {
+      padding: 70px 0 80px;
+    }
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .hero-content h1 {
+      font-size: 60px;
+      font-weight: 500;
+      line-height: 1.18;
+      letter-spacing: -1.5px;
+      margin-bottom: 35px;
+    }
+    .hero-content p {
+      font-size: 20px;
+      line-height: 1.7;
+      margin-bottom: 35px;
+      max-width: 490px;
+    }
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-visual svg {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+    }
+
+    /* ========== BRANDS MARQUEE ========== */
+    .brands {
+      background: var(--dark);
+      padding: 22px 0;
+      overflow: hidden;
+    }
+    .marquee-wrap {
+      display: flex;
+      overflow: hidden;
+    }
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      animation: marquee 28s linear infinite;
+      will-change: transform;
+    }
+    .marquee-track:hover { animation-play-state: paused; }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .brand-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: #fff;
+      font-size: 22px;
+      font-weight: 500;
+      padding: 0 44px;
+      border-right: 1px solid rgba(255,255,255,0.25);
+      white-space: nowrap;
+    }
+    .brand-item:last-child { border-right: none; }
+    .brand-item svg { flex-shrink: 0; }
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ========== SERVICES ========== */
+    .services { padding: var(--sp) 0; }
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .service-card {
+      border: var(--border);
+      border-radius: var(--r-xl);
+      padding: 50px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 310px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .service-card:hover { transform: translateY(-3px); }
+    .service-card.s-gray { background: var(--gray); }
+    .service-card.s-dark { background: var(--dark); }
+    .service-card.s-green { background: var(--green); }
+    .service-card.s-white { background: #fff; }
+    .service-name {
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.35;
+      z-index: 2;
+      position: relative;
+    }
+    .name-pill {
+      display: inline;
+      background: var(--green);
+      padding: 2px 7px;
+      border-radius: var(--r-sm);
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .service-card.s-dark .name-pill,
+    .service-card.s-green .name-pill { background: var(--white); }
+    .service-foot {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-top: 30px;
+      position: relative;
+      z-index: 2;
+    }
+    .learn-link {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      font-size: 20px;
+      color: var(--dark);
+      transition: gap 0.2s;
+    }
+    .learn-link:hover { gap: 20px; }
+    .learn-link.light { color: #fff; }
+    .arrow-btn {
+      width: 41px;
+      height: 41px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 20px;
+    }
+    .arrow-dark { background: var(--dark); color: #fff; }
+    .arrow-white { background: #fff; color: var(--dark); }
+    .arrow-green { background: var(--green); color: var(--dark); }
+    .svc-img {
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+      width: 175px;
+      height: 175px;
+      pointer-events: none;
+    }
+
+    /* CTA Banner inside services */
+    .cta-banner {
+      background: var(--gray);
+      border: var(--border);
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow);
+      padding: 58px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .cta-banner h3 {
+      font-size: 30px;
+      font-weight: 500;
+      max-width: 500px;
+      line-height: 1.4;
+    }
+
+    /* ========== CASE STUDIES ========== */
+    .case-studies-wrap {
+      padding: 0 40px;
+      margin-bottom: var(--sp);
+    }
+    .case-studies-inner {
+      background: var(--dark);
+      border-radius: var(--r-xl);
+      padding: 80px 60px;
+    }
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .case-item {
+      padding: 36px 64px;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+    .case-item:first-child { padding-left: 0; }
+    .case-item:last-child { border-right: none; padding-right: 0; }
+    .case-item p {
+      color: #fff;
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+    .case-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green);
+      font-size: 20px;
+      transition: gap 0.2s;
+    }
+    .case-link:hover { gap: 16px; }
+    .case-link svg { flex-shrink: 0; }
+
+    /* ========== PROCESS ========== */
+    .process { padding: var(--sp) 0; }
+    .acc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+    .acc-item {
+      border: var(--border);
+      border-radius: var(--r-xl);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .acc-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 41px 60px;
+      cursor: pointer;
+      background: var(--gray);
+      gap: 20px;
+      transition: background 0.3s;
+      width: 100%;
+      text-align: left;
+      border: none;
+    }
+    .acc-head.active { background: var(--green); }
+    .acc-head-left {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .acc-num {
+      font-size: 60px;
+      font-weight: 500;
+      line-height: 1;
+    }
+    .acc-title {
+      font-size: 30px;
+      font-weight: 500;
+    }
+    .acc-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid var(--dark);
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+    .acc-icon.rotated { transform: rotate(45deg); }
+    .acc-body {
+      display: none;
+      padding: 0 60px 41px;
+      background: var(--green);
+      border-top: var(--border);
+    }
+    .acc-body.open { display: block; }
+    .acc-body p {
+      font-size: 18px;
+      line-height: 1.7;
+      padding-top: 30px;
+    }
+
+    /* ========== TEAM ========== */
+    .team { padding: var(--sp) 0; }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .team-card {
+      border: var(--border);
+      border-radius: var(--r-xl);
+      padding: 40px 35px;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s;
+    }
+    .team-card:hover { transform: translateY(-3px); }
+    .team-card-top {
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+      padding-bottom: 28px;
+      border-bottom: var(--border);
+      margin-bottom: 28px;
+    }
+    .team-avatar {
+      width: 105px;
+      height: 105px;
+      border-radius: 50%;
+      border: 3px solid var(--dark);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .team-meta h3 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .team-meta p {
+      font-size: 18px;
+      color: #555;
+    }
+    .team-social {
+      margin-left: auto;
+      align-self: flex-start;
+    }
+    .team-social a {
+      display: flex;
+      width: 30px;
+      height: 30px;
+      background: var(--dark);
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      transition: background 0.2s;
+    }
+    .team-social a:hover { background: var(--green); color: var(--dark); }
+    .team-desc {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    .team-footer-row {
+      text-align: right;
+    }
+
+    /* ========== TESTIMONIALS ========== */
+    .testimonials-wrap {
+      padding: 0 40px;
+      margin-bottom: var(--sp);
+    }
+    .testimonials-inner {
+      background: var(--dark);
+      border-radius: var(--r-xl);
+      padding: 80px 60px;
+    }
+    .t-slider-wrap { overflow: hidden; }
+    .t-slider {
+      display: flex;
+      gap: 50px;
+      transition: transform 0.5s ease;
+    }
+    .t-card {
+      border: 1px solid var(--green);
+      border-radius: var(--r-xl);
+      padding: 50px 52px;
+      flex-shrink: 0;
+      width: calc(50% - 25px);
+    }
+    .t-quote {
+      color: var(--green);
+      font-size: 90px;
+      line-height: 0.6;
+      margin-bottom: 15px;
+    }
+    .t-text {
+      color: #fff;
+      font-size: 18px;
+      line-height: 1.7;
+      border-top: 1px solid rgba(255,255,255,0.3);
+      padding-top: 28px;
+      margin-bottom: 24px;
+    }
+    .t-name {
+      color: var(--green);
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .t-role {
+      color: #fff;
+      font-size: 16px;
+    }
+    .t-controls {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 50px;
+      justify-content: center;
+    }
+    .t-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid #fff;
+      background: transparent;
+      color: #fff;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .t-btn:hover { background: var(--green); border-color: var(--green); color: var(--dark); }
+    .t-dots { display: flex; gap: 10px; }
+    .t-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.3);
+      cursor: pointer;
+      border: none;
+      transition: background 0.2s;
+    }
+    .t-dot.on { background: var(--green); }
+
+    /* ========== CONTACT ========== */
+    .contact { padding: var(--sp) 0; }
+    .contact-box {
+      background: var(--gray);
+      border-radius: var(--r-xl);
+      padding: 60px 100px;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 60px;
+      align-items: start;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-deco {
+      position: absolute;
+      right: -60px;
+      bottom: -80px;
+      width: 350px;
+      height: 350px;
+      pointer-events: none;
+      opacity: 0.15;
+    }
+    .contact-radios {
+      display: flex;
+      gap: 32px;
+      margin-bottom: 32px;
+    }
+    .radio-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      font-size: 18px;
+      user-select: none;
+    }
+    .radio-wrap input[type="radio"] { display: none; }
+    .radio-custom {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 2px solid var(--dark);
+      background: #fff;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .radio-wrap input[type="radio"]:checked + .radio-custom::after {
+      content: '';
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--dark);
+      display: block;
+    }
+    .form-field { margin-bottom: 25px; }
+    .form-field label {
+      display: block;
+      font-size: 16px;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 22px 30px;
+      border: 1px solid var(--dark);
+      border-radius: var(--r-md);
+      font-size: 18px;
+      background: #fff;
+      color: var(--dark);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-field input::placeholder,
+    .form-field textarea::placeholder { color: rgba(25,26,35,0.35); }
+    .form-field input:focus,
+    .form-field textarea:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(185,255,102,0.25);
+    }
+    .form-field textarea { height: 190px; resize: none; }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--dark);
+      border-radius: var(--r-xl) var(--r-xl) 0 0;
+      margin: 0 40px;
+      padding: 55px 60px 50px;
+    }
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 55px;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+    .footer-logo { font-size: 26px; font-weight: 700; color: #fff; }
+    .footer-nav { display: flex; gap: 40px; flex-wrap: wrap; }
+    .footer-nav a {
+      color: #fff;
+      font-size: 18px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: rgba(255,255,255,0.4);
+      transition: text-decoration-color 0.2s;
+    }
+    .footer-nav a:hover { text-decoration-color: #fff; }
+    .footer-social { display: flex; gap: 20px; }
+    .soc-icon {
+      width: 30px;
+      height: 30px;
+      background: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--dark);
+      transition: background 0.2s, color 0.2s;
+      flex-shrink: 0;
+    }
+    .soc-icon:hover { background: var(--green); }
+    .footer-hr { border: none; border-top: 1px solid #fff; margin: 0; }
+    .footer-mid {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding: 55px 0;
+    }
+    .footer-contact-info h4 {
+      display: inline-block;
+      background: var(--green);
+      color: var(--dark);
+      font-size: 20px;
+      font-weight: 500;
+      padding: 4px 14px;
+      border-radius: var(--r-sm);
+      margin-bottom: 27px;
+    }
+    .footer-contact-info p {
+      color: #fff;
+      font-size: 18px;
+      line-height: 2.1;
+    }
+    .footer-subscribe { max-width: 500px; flex: 1; }
+    .footer-subscribe h4 {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 27px;
+    }
+    .sub-form { display: flex; gap: 20px; }
+    .sub-form input {
+      flex: 1;
+      min-width: 0;
+      padding: 22px 35px;
+      border: 1px solid #fff;
+      border-radius: var(--r-md);
+      background: transparent;
+      color: #fff;
+      font-size: 18px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .sub-form input::placeholder { color: rgba(255,255,255,0.4); }
+    .sub-form input:focus { border-color: var(--green); }
+    .sub-btn {
+      background: var(--green);
+      color: var(--dark);
+      border: none;
+      border-radius: var(--r-md);
+      padding: 22px 35px;
+      font-size: 20px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .sub-btn:hover { background: #fff; }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding-top: 55px;
+    }
+    .footer-bottom p, .footer-bottom a {
+      color: #fff;
+      font-size: 18px;
+    }
+    .footer-bottom a {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: rgba(255,255,255,0.5);
+    }
+    .footer-bottom a:hover { text-decoration-color: #fff; }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 1280px) {
+      .container { padding: 0 30px; }
+      :root { --max-w: 100%; }
+      .hero-content h1 { font-size: 52px; }
+      .contact-box { padding: 60px 60px; }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-content h1 { font-size: 44px; }
+      .contact-box { padding: 50px 40px; }
+      .case-item { padding: 36px 40px; }
+    }
+
+    @media (max-width: 1024px) {
+      /* Hamburger */
+      .hamburger { display: flex; }
+      .nav-links, .nav-cta { display: none !important; }
+
+      .hero .container { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .hero-content h1 { font-size: 42px; }
+
+      .services-grid { grid-template-columns: 1fr; }
+      .cta-banner { flex-direction: column; text-align: center; }
+      .cta-banner h3 { max-width: 100%; }
+
+      .cases-grid { grid-template-columns: 1fr; }
+      .case-item {
+        padding: 30px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+      }
+      .case-item:last-child { border-bottom: none; }
+
+      .team-grid { grid-template-columns: 1fr 1fr; }
+
+      .t-card { width: 100%; }
+
+      .contact-box { grid-template-columns: 1fr; padding: 50px 40px; }
+      .contact-deco { display: none; }
+
+      .footer-top { flex-direction: column; align-items: flex-start; }
+      .footer-mid { flex-direction: column; }
+      .sub-form { flex-direction: column; }
+      .sub-btn { width: 100%; text-align: center; }
+    }
+
+    @media (max-width: 768px) {
+      :root { --sp: 80px; }
+
+      .hero { padding: 50px 0 60px; }
+      .hero-content h1 { font-size: 36px; letter-spacing: -0.5px; }
+      .hero-content p { font-size: 18px; }
+
+      .section-intro { flex-direction: column; gap: 18px; margin-bottom: 50px; }
+      .s-badge { font-size: 30px; }
+      .s-desc { font-size: 17px; }
+
+      .service-card { padding: 38px 30px; min-height: auto; }
+      .service-name { font-size: 26px; }
+      .svc-img { width: 130px; height: 130px; }
+
+      .case-studies-wrap, .testimonials-wrap { padding: 0 20px; }
+      .case-studies-inner, .testimonials-inner { padding: 50px 30px; }
+      .case-item p { font-size: 16px; }
+
+      .acc-head { padding: 28px 30px; }
+      .acc-num { font-size: 40px; }
+      .acc-title { font-size: 22px; }
+      .acc-icon { width: 48px; height: 48px; font-size: 26px; }
+      .acc-body { padding: 0 30px 30px; }
+
+      .team-grid { grid-template-columns: 1fr; }
+      .team-card { padding: 30px 25px; }
+
+      .contact-box { padding: 40px 25px; }
+      .contact-radios { flex-direction: column; gap: 20px; }
+
+      .footer { margin: 0 15px; padding: 40px 25px 35px; }
+      .footer-nav { gap: 20px; }
+      .footer-bottom { flex-direction: column; gap: 15px; }
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 0 20px; }
+
+      .hero-content h1 { font-size: 28px; }
+      .hero-content p { font-size: 16px; }
+      .btn { padding: 15px 22px; font-size: 17px; }
+
+      .s-badge { font-size: 24px; }
+
+      .acc-head { padding: 22px 20px; gap: 12px; }
+      .acc-head-left { gap: 16px; }
+      .acc-num { font-size: 30px; }
+      .acc-title { font-size: 18px; }
+      .acc-icon { width: 40px; height: 40px; font-size: 22px; }
+
+      .service-card { padding: 30px 24px; }
+      .service-name { font-size: 22px; }
+      .svc-img { width: 100px; height: 100px; bottom: 15px; right: 15px; }
+
+      .t-card { padding: 35px 28px; }
+      .t-text { font-size: 16px; }
+
+      .footer-nav { flex-direction: column; gap: 12px; }
+      .footer-subscribe { max-width: 100%; width: 100%; }
+    }
+
+    /* ========== TV / LARGE SCREENS ========== */
+    @media (min-width: 1536px) {
+      :root { --max-w: 1400px; }
+      .hero-content h1 { font-size: 70px; }
+      .s-badge { font-size: 48px; }
+      .s-desc { font-size: 20px; max-width: 680px; }
+      .service-name { font-size: 34px; }
+      .acc-num { font-size: 70px; }
+      .acc-title { font-size: 34px; }
+    }
+
+    @media (min-width: 1920px) {
+      :root { --max-w: 1700px; --sp: 160px; }
+      body { font-size: 18px; }
+      .hero-content h1 { font-size: 82px; }
+      .logo { font-size: 32px; }
+      .nav-links a { font-size: 22px; }
+      .s-badge { font-size: 56px; }
+      .s-desc { font-size: 22px; max-width: 780px; }
+      .service-name { font-size: 38px; }
+      .learn-link { font-size: 22px; }
+      .case-item p { font-size: 20px; }
+      .case-link { font-size: 22px; }
+      .acc-num { font-size: 80px; }
+      .acc-title { font-size: 38px; }
+      .acc-body p { font-size: 20px; }
+      .team-grid { grid-template-columns: repeat(3, 1fr); }
+      .t-text { font-size: 20px; }
+      .form-field input, .form-field textarea { font-size: 20px; padding: 26px 35px; }
+      .btn { padding: 24px 44px; font-size: 22px; }
+    }
+
+    @media (min-width: 2560px) {
+      :root { --max-w: 2200px; --sp: 200px; }
+      .hero-content h1 { font-size: 110px; }
+      .s-badge { font-size: 70px; }
+      .s-desc { font-size: 28px; max-width: 980px; }
+      .service-card { border-radius: 60px; padding: 70px; }
+      .service-name { font-size: 48px; }
+      .acc-head { padding: 55px 80px; }
+      .acc-num { font-size: 100px; }
+      .acc-title { font-size: 48px; }
+      .btn { padding: 30px 55px; font-size: 26px; border-radius: 20px; }
+      .footer { padding: 70px 80px 65px; }
+    }
+
+    /* Print */
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="logo">Positivus</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#about" data-nav="about">About us</a></li>
+          <li><a href="#services" data-nav="services">Services</a></li>
+          <li><a href="#" data-nav="cases">Use Cases</a></li>
+          <li><a href="#" data-nav="pricing">Pricing</a></li>
+          <li><a href="#" data-nav="blog">Blog</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-outline nav-cta">Request a quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#about">About us</a>
+    <a href="#services">Services</a>
+    <a href="#">Use Cases</a>
+    <a href="#">Pricing</a>
+    <a href="#">Blog</a>
+    <a href="#contact" class="btn btn-green" style="margin-top:10px;">Request a quote</a>
+  </nav>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Navigating the digital landscape for success</h1>
+          <p>Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.</p>
+          <a href="#contact" class="btn btn-dark">Book a consultation</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- HERO ILLUSTRATION -->
+          <svg viewBox="0 0 600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background blob -->
+            <ellipse cx="335" cy="270" rx="220" ry="210" fill="#F3F3F3" stroke="#191A23" stroke-width="1.5"/>
+            <!-- Person body -->
+            <circle cx="320" cy="165" r="52" fill="#191A23"/>
+            <!-- Face details -->
+            <circle cx="305" cy="158" r="7" fill="#fff"/>
+            <circle cx="335" cy="158" r="7" fill="#fff"/>
+            <path d="M308 178 Q320 190 332 178" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Torso -->
+            <rect x="275" y="220" width="90" height="110" rx="22" fill="#191A23"/>
+            <!-- Shirt collar/accent -->
+            <rect x="297" y="220" width="46" height="25" rx="8" fill="#B9FF66"/>
+            <!-- Arms -->
+            <rect x="198" y="228" width="77" height="22" rx="11" fill="#191A23"/>
+            <rect x="365" y="228" width="77" height="22" rx="11" fill="#191A23"/>
+            <!-- Hands -->
+            <circle cx="192" cy="239" r="16" fill="#191A23"/>
+            <circle cx="448" cy="239" r="16" fill="#191A23"/>
+            <!-- Legs -->
+            <rect x="282" y="330" width="26" height="88" rx="13" fill="#191A23"/>
+            <rect x="330" y="330" width="26" height="88" rx="13" fill="#191A23"/>
+            <!-- Shoes -->
+            <ellipse cx="295" cy="422" rx="22" ry="10" fill="#191A23"/>
+            <ellipse cx="343" cy="422" rx="22" ry="10" fill="#191A23"/>
+
+            <!-- MEGAPHONE -->
+            <path d="M440 190 L545 128 L545 292 L440 248 Z" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+            <rect x="415" y="200" width="30" height="44" rx="6" fill="#191A23"/>
+            <!-- Sound waves -->
+            <path d="M556 168 Q575 210 556 252" stroke="#191A23" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M568 150 Q595 210 568 270" stroke="#191A23" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+            <!-- ANALYTICS CARD (left) -->
+            <rect x="30" y="145" width="195" height="148" rx="16" fill="#fff" stroke="#191A23" stroke-width="2"/>
+            <text x="48" y="180" font-size="14" fill="#191A23" font-family="Space Grotesk" font-weight="600">Analytics</text>
+            <!-- Bars inside card -->
+            <rect x="48" y="218" width="24" height="55" rx="4" fill="#B9FF66"/>
+            <rect x="80" y="200" width="24" height="73" rx="4" fill="#191A23"/>
+            <rect x="112" y="210" width="24" height="63" rx="4" fill="#B9FF66"/>
+            <rect x="144" y="195" width="24" height="78" rx="4" fill="#191A23"/>
+            <rect x="176" y="208" width="24" height="65" rx="4" fill="#B9FF66"/>
+            <!-- Trend line -->
+            <polyline points="60,215 92,198 124,208 156,192 188,205" stroke="#191A23" stroke-width="2" fill="none"/>
+
+            <!-- GROWTH CARD (bottom right) -->
+            <rect x="430" y="340" width="145" height="88" rx="14" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+            <text x="448" y="372" font-size="12" fill="#191A23" font-family="Space Grotesk" font-weight="500">Growth Rate</text>
+            <text x="448" y="408" font-size="28" fill="#191A23" font-family="Space Grotesk" font-weight="700">+200%</text>
+
+            <!-- STAR decorations -->
+            <text x="90" y="120" font-size="28" fill="#B9FF66">★</text>
+            <text x="460" y="80" font-size="20" fill="#191A23">★</text>
+            <text x="40" y="370" font-size="16" fill="#191A23">★</text>
+            <text x="400" y="490" font-size="22" fill="#B9FF66">★</text>
+            <text x="165" y="490" font-size="14" fill="#191A23">★</text>
+
+            <!-- Dots decoration -->
+            <circle cx="450" cy="440" r="9" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+            <circle cx="105" cy="435" r="6" fill="#191A23"/>
+            <circle cx="145" cy="62" r="7" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+            <circle cx="500" cy="120" r="5" fill="#B9FF66"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BRAND LOGOS ===================== -->
+    <div class="brands" role="region" aria-label="Our clients">
+      <div class="marquee-wrap">
+        <div class="marquee-track" aria-hidden="true">
+          <!-- Group 1 -->
+          <div class="brand-group">
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10S19.523 4 14 4z" fill="#FF9900"/><path d="M10 13.5c1.5-2 4-3 6.5-2.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M18 17c-1 .5-2 .8-3 .8-2.8 0-5-2.2-5-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Amazon
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" fill="#EA4C89"/><path d="M10 18c1.5-2.5 4-5 8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="10" r="2.5" fill="#fff"/></svg>
+              Dribbble
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="5" fill="#FF7A59"/><path d="M13 9v10M9 13h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+              HubSpot
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="5" fill="#000"/><rect x="9" y="9" width="10" height="10" rx="2" fill="#fff"/></svg>
+              Notion
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="4" fill="#E50914"/><path d="M10 10l4 4-4 4M18 14H14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+              Netflix
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="10" width="20" height="12" rx="4" fill="#2D8CFF"/><circle cx="9" cy="16" r="2.5" fill="#fff"/><circle cx="19" cy="16" r="2.5" fill="#fff"/></svg>
+              Zoom
+            </div>
+          </div>
+          <!-- Group 2 (duplicate for infinite) -->
+          <div class="brand-group">
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4C8.477 4 4 8.477 4 14s4.477 10 10 10 10-4.477 10-10S19.523 4 14 4z" fill="#FF9900"/><path d="M10 13.5c1.5-2 4-3 6.5-2.5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M18 17c-1 .5-2 .8-3 .8-2.8 0-5-2.2-5-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Amazon
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="10" fill="#EA4C89"/><path d="M10 18c1.5-2.5 4-5 8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="18" cy="10" r="2.5" fill="#fff"/></svg>
+              Dribbble
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="5" fill="#FF7A59"/><path d="M13 9v10M9 13h10" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+              HubSpot
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="5" fill="#000"/><rect x="9" y="9" width="10" height="10" rx="2" fill="#fff"/></svg>
+              Notion
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="4" fill="#E50914"/><path d="M10 10l4 4-4 4M18 14H14" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+              Netflix
+            </div>
+            <div class="brand-item">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="10" width="20" height="12" rx="4" fill="#2D8CFF"/><circle cx="9" cy="16" r="2.5" fill="#fff"/><circle cx="19" cy="16" r="2.5" fill="#fff"/></svg>
+              Zoom
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Services</h2>
+          <p class="s-desc">At our digital marketing agency, we offer a range of services to help businesses grow and succeed online. These services include:</p>
+        </div>
+        <div class="services-grid">
+
+          <!-- Card 1: SEO (Gray bg) -->
+          <div class="service-card s-gray">
+            <div class="service-name">
+              <span class="name-pill">Search engine</span><br>
+              <span class="name-pill">optimization</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link dark">
+                <span class="arrow-btn arrow-dark">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="80" cy="80" r="52" fill="#fff" stroke="#191A23" stroke-width="2.5"/>
+              <rect x="56" y="68" width="48" height="7" rx="3.5" fill="#191A23"/>
+              <rect x="56" y="82" width="36" height="7" rx="3.5" fill="#B9FF66"/>
+              <rect x="56" y="96" width="42" height="7" rx="3.5" fill="#191A23"/>
+              <circle cx="74" cy="74" r="28" fill="none" stroke="#191A23" stroke-width="2"/>
+              <line x1="116" y1="116" x2="148" y2="148" stroke="#191A23" stroke-width="8" stroke-linecap="round"/>
+              <text x="128" y="62" font-size="22" fill="#B9FF66">★</text>
+            </svg>
+          </div>
+
+          <!-- Card 2: PPC (Dark bg) -->
+          <div class="service-card s-dark">
+            <div class="service-name">
+              <span class="name-pill">Pay-per-click</span><br>
+              <span class="name-pill">advertising</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link light">
+                <span class="arrow-btn arrow-white">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="18" y="30" width="138" height="105" rx="12" fill="#fff" stroke="#fff" stroke-width="0"/>
+              <rect x="18" y="30" width="138" height="32" rx="12" fill="#B9FF66"/>
+              <circle cx="36" cy="46" r="6" fill="#191A23"/>
+              <circle cx="55" cy="46" r="6" fill="#191A23"/>
+              <text x="50" y="108" font-size="50" fill="#191A23" font-family="Space Grotesk" font-weight="700">$</text>
+              <path d="M120 96 L138 120 L142 112 L152 122 L148 130 L138 120 L133 128 Z" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+            </svg>
+          </div>
+
+          <!-- Card 3: Social Media (Green bg) -->
+          <div class="service-card s-green">
+            <div class="service-name">
+              <span class="name-pill">Social Media</span><br>
+              <span class="name-pill">Marketing</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link dark">
+                <span class="arrow-btn arrow-dark">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="88" cy="88" r="28" fill="#191A23"/>
+              <text x="76" y="97" font-size="22" fill="#B9FF66">♥</text>
+              <circle cx="32" cy="35" r="20" fill="#fff" stroke="#191A23" stroke-width="2"/>
+              <circle cx="143" cy="35" r="20" fill="#fff" stroke="#191A23" stroke-width="2"/>
+              <circle cx="32" cy="142" r="20" fill="#fff" stroke="#191A23" stroke-width="2"/>
+              <circle cx="143" cy="142" r="20" fill="#fff" stroke="#191A23" stroke-width="2"/>
+              <line x1="50" y1="50" x2="65" y2="68" stroke="#191A23" stroke-width="2"/>
+              <line x1="125" y1="50" x2="110" y2="68" stroke="#191A23" stroke-width="2"/>
+              <line x1="50" y1="127" x2="65" y2="108" stroke="#191A23" stroke-width="2"/>
+              <line x1="125" y1="127" x2="110" y2="108" stroke="#191A23" stroke-width="2"/>
+              <text x="22" y="42" font-size="15" fill="#191A23" font-weight="600">f</text>
+              <text x="136" y="42" font-size="13" fill="#191A23">in</text>
+              <text x="24" y="149" font-size="13" fill="#191A23">✎</text>
+              <text x="137" y="148" font-size="13" fill="#191A23">▶</text>
+            </svg>
+          </div>
+
+          <!-- Card 4: Email Marketing (Gray bg) -->
+          <div class="service-card s-gray">
+            <div class="service-name">
+              <span class="name-pill">Email</span><br>
+              <span class="name-pill">Marketing</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link dark">
+                <span class="arrow-btn arrow-dark">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="18" y="48" width="140" height="95" rx="12" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+              <path d="M18 65 L88 108 L158 65" stroke="#191A23" stroke-width="2" fill="none"/>
+              <path d="M96 133 L145 82 L30 98 L78 124 Z" fill="#191A23"/>
+              <text x="15" y="42" font-size="16" fill="#191A23">★</text>
+              <text x="148" y="42" font-size="16" fill="#191A23">★</text>
+            </svg>
+          </div>
+
+          <!-- Card 5: Content Creation (Dark bg) -->
+          <div class="service-card s-dark">
+            <div class="service-name">
+              <span class="name-pill">Content</span><br>
+              <span class="name-pill">Creation</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link light">
+                <span class="arrow-btn arrow-white">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="25" y="18" width="102" height="132" rx="10" fill="#fff" stroke="#fff" stroke-width="0"/>
+              <rect x="25" y="18" width="102" height="132" rx="10" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+              <rect x="42" y="48" width="68" height="7" rx="3.5" fill="#fff"/>
+              <rect x="42" y="64" width="56" height="7" rx="3.5" fill="#B9FF66"/>
+              <rect x="42" y="80" width="62" height="7" rx="3.5" fill="#fff"/>
+              <rect x="42" y="96" width="50" height="7" rx="3.5" fill="#fff"/>
+              <rect x="42" y="112" width="44" height="7" rx="3.5" fill="rgba(255,255,255,0.4)"/>
+              <rect x="118" y="100" width="16" height="56" rx="5" fill="#B9FF66" transform="rotate(-45 118 100)"/>
+              <path d="M100 152 L108 136 L114 142 Z" fill="#B9FF66"/>
+            </svg>
+          </div>
+
+          <!-- Card 6: Analytics (Gray bg) -->
+          <div class="service-card s-gray">
+            <div class="service-name">
+              <span class="name-pill">Analytics and</span><br>
+              <span class="name-pill">Tracking</span>
+            </div>
+            <div class="service-foot">
+              <a href="#" class="learn-link dark">
+                <span class="arrow-btn arrow-dark">&#8599;</span>
+                Learn more
+              </a>
+            </div>
+            <svg class="svc-img" viewBox="0 0 175 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="15" y="28" width="145" height="118" rx="12" fill="#fff" stroke="#191A23" stroke-width="2"/>
+              <rect x="15" y="28" width="145" height="30" rx="12" fill="#191A23"/>
+              <rect x="30" y="115" width="20" height="18" rx="3" fill="#B9FF66"/>
+              <rect x="58" y="100" width="20" height="33" rx="3" fill="#B9FF66"/>
+              <rect x="86" y="85" width="20" height="48" rx="3" fill="#191A23"/>
+              <rect x="114" y="93" width="20" height="40" rx="3" fill="#B9FF66"/>
+              <polyline points="40,112 68,96 96,80 124,88 148,65" stroke="#191A23" stroke-width="2.5" fill="none"/>
+              <circle cx="40" cy="112" r="3.5" fill="#191A23"/>
+              <circle cx="68" cy="96" r="3.5" fill="#191A23"/>
+              <circle cx="96" cy="80" r="3.5" fill="#191A23"/>
+              <circle cx="124" cy="88" r="3.5" fill="#191A23"/>
+              <circle cx="148" cy="65" r="4" fill="#B9FF66" stroke="#191A23" stroke-width="1.5"/>
+            </svg>
+          </div>
+
+          <!-- CTA Banner (full width) -->
+          <div class="cta-banner" style="grid-column: 1 / -1;">
+            <h3>Let's make things happen</h3>
+            <a href="#contact" class="btn btn-dark">Get your free proposal</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CASE STUDIES ===================== -->
+    <div class="case-studies-wrap" id="about">
+      <div class="case-studies-inner">
+        <div class="section-intro">
+          <h2 class="s-badge">Case Studies</h2>
+          <p class="s-desc light">Explore Real-Life Examples of Our Proven Digital Marketing Success through Our Case Studies</p>
+        </div>
+        <div class="cases-grid">
+          <div class="case-item">
+            <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="case-item">
+            <p>For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key keywords and a 200% increase in organic traffic.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="case-item">
+            <p>For a national retail chain, we created a social media marketing campaign that increased followers by 25% and generated a 20% increase in online sales.</p>
+            <a href="#" class="case-link">
+              Learn more
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="#B9FF66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== WORKING PROCESS ===================== -->
+    <section class="process" id="process">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Our Working Process</h2>
+          <p class="s-desc">Step-by-Step Guide to Achieving Your Business Goals</p>
+        </div>
+        <div class="acc-list">
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="true">
+              <div class="acc-head-left">
+                <span class="acc-num">01</span>
+                <span class="acc-title">Consultation</span>
+              </div>
+              <span class="acc-icon rotated" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body open">
+              <p>During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">02</span>
+                <span class="acc-title">Research and Strategy Development</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We conduct thorough research on your industry, competitors, and target market to develop a comprehensive strategy that aligns with your business objectives and maximizes your marketing ROI.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">03</span>
+                <span class="acc-title">Implementation</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>Our team executes the developed strategy, implementing all marketing initiatives across various channels while ensuring consistency and quality in every aspect of the campaign.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">04</span>
+                <span class="acc-title">Monitoring and Optimization</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We continuously monitor campaign performance, analyze data, and make data-driven optimizations to improve results and ensure your marketing efforts are delivering the best possible outcomes.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">05</span>
+                <span class="acc-title">Reporting and Communication</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>Regular reporting and transparent communication keep you informed about campaign progress, key metrics, and insights, ensuring you're always aware of how your marketing investments are performing.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button class="acc-head" aria-expanded="false">
+              <div class="acc-head-left">
+                <span class="acc-num">06</span>
+                <span class="acc-title">Continual Improvement</span>
+              </div>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-body">
+              <p>We believe in continuous improvement, regularly reviewing and refining our strategies based on performance data and market changes to ensure long-term success and growth for your business.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TEAM ===================== -->
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Team</h2>
+          <p class="s-desc">Meet the skilled and experienced team behind our successful digital marketing strategies</p>
+        </div>
+        <div class="team-grid">
+
+          <!-- Member 1 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#B9FF66"/>
+                  <circle cx="52" cy="40" r="20" fill="#191A23"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#191A23"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>John Smith</h3>
+                <p>CEO and Founder</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy</p>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#191A23"/>
+                  <circle cx="52" cy="40" r="20" fill="#B9FF66"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#B9FF66"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>Jane Doe</h3>
+                <p>Director of Operations</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">7+ years of experience in project management and team leadership. Strong organizational and communication skills</p>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#F3F3F3"/>
+                  <circle cx="52" cy="40" r="20" fill="#191A23"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#191A23"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>Michael Brown</h3>
+                <p>Senior SEO Specialist</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization</p>
+          </div>
+
+          <!-- Member 4 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#B9FF66"/>
+                  <circle cx="52" cy="40" r="20" fill="#191A23"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#191A23"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>Emily Johnson</h3>
+                <p>PPC Manager</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">3+ years of experience in paid search advertising. Skilled in campaign management and performance analysis</p>
+          </div>
+
+          <!-- Member 5 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#191A23"/>
+                  <circle cx="52" cy="40" r="20" fill="#fff"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#fff"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>Brian Williams</h3>
+                <p>Social Media Specialist</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">4+ years of experience in social media marketing. Proficient in creating and scheduling content, analyzing metrics, and building engagement</p>
+          </div>
+
+          <!-- Member 6 -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar">
+                <svg width="105" height="105" viewBox="0 0 105 105" fill="none">
+                  <rect width="105" height="105" fill="#F3F3F3"/>
+                  <circle cx="52" cy="40" r="20" fill="#B9FF66"/>
+                  <ellipse cx="52" cy="80" rx="28" ry="20" fill="#191A23"/>
+                </svg>
+              </div>
+              <div class="team-meta">
+                <h3>Sarah Kim</h3>
+                <p>Content Creator</p>
+              </div>
+              <div class="team-social">
+                <a href="#" aria-label="LinkedIn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+              </div>
+            </div>
+            <p class="team-desc">2+ years of experience in writing and editing. Skilled in creating compelling, SEO-optimized content for various industries</p>
+          </div>
+
+        </div>
+        <div class="team-footer-row">
+          <a href="#" class="btn btn-outline">See all team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <div class="testimonials-wrap" id="testimonials">
+      <div class="testimonials-inner">
+        <div class="section-intro">
+          <h2 class="s-badge">Testimonials</h2>
+          <p class="s-desc light">Hear from Our Satisfied Clients: Read Our Testimonials to Learn More about Our Digital Marketing Services</p>
+        </div>
+        <div class="t-slider-wrap">
+          <div class="t-slider" id="tSlider">
+
+            <div class="t-card">
+              <div class="t-quote">"</div>
+              <p class="t-text">We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly cares about the success of our business. We highly recommend Positivus to any company looking to grow their online presence.</p>
+              <p class="t-name">John Smith</p>
+              <p class="t-role">Marketing Director at XYZ Corp</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote">"</div>
+              <p class="t-text">Positivus transformed our digital strategy completely. Their SEO expertise brought us to the first page of Google for our most important keywords. The ROI we've seen has been exceptional and their communication throughout the process has been outstanding.</p>
+              <p class="t-name">Sarah Johnson</p>
+              <p class="t-role">CEO at TechStart Solutions</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote">"</div>
+              <p class="t-text">The social media campaigns Positivus created for us exceeded all our expectations. Our follower count doubled within three months and our engagement rates are through the roof. Their creative approach to content marketing is truly innovative.</p>
+              <p class="t-name">Michael Chen</p>
+              <p class="t-role">Head of Marketing at RetailBrand</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote">"</div>
+              <p class="t-text">Working with Positivus has been a game-changer for our e-commerce business. Their PPC campaigns reduced our cost-per-acquisition by 40% while increasing conversions. I can't recommend them enough for any business serious about digital growth.</p>
+              <p class="t-name">Amanda Torres</p>
+              <p class="t-role">E-commerce Director at ShopNow</p>
+            </div>
+
+            <div class="t-card">
+              <div class="t-quote">"</div>
+              <p class="t-text">The content creation team at Positivus really understands our brand voice and industry. Every piece of content they produce resonates with our audience and drives meaningful engagement. They've become an indispensable part of our marketing team.</p>
+              <p class="t-name">David Park</p>
+              <p class="t-role">Brand Manager at InnovateCo</p>
+            </div>
+
+          </div>
+        </div>
+        <div class="t-controls">
+          <button class="t-btn" id="tPrev" aria-label="Previous testimonial">&#8592;</button>
+          <div class="t-dots" id="tDots"></div>
+          <button class="t-btn" id="tNext" aria-label="Next testimonial">&#8594;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="s-badge">Contact Us</h2>
+          <p class="s-desc">Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+        </div>
+        <div class="contact-box">
+          <div class="contact-left">
+            <div class="contact-radios">
+              <label class="radio-wrap">
+                <input type="radio" name="contactType" value="sayHi" checked/>
+                <span class="radio-custom"></span>
+                Say Hi
+              </label>
+              <label class="radio-wrap">
+                <input type="radio" name="contactType" value="getQuote"/>
+                <span class="radio-custom"></span>
+                Get a Quote
+              </label>
+            </div>
+            <!-- Decorative illustration -->
+            <svg class="contact-deco" viewBox="0 0 350 350" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="175" cy="175" r="170" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+              <circle cx="175" cy="140" r="55" fill="#191A23"/>
+              <ellipse cx="175" cy="255" rx="80" ry="60" fill="#191A23"/>
+              <circle cx="148" cy="132" r="10" fill="#B9FF66"/>
+              <circle cx="202" cy="132" r="10" fill="#B9FF66"/>
+              <path d="M155 165 Q175 182 195 165" stroke="#B9FF66" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="contact-right">
+            <form id="contactForm" novalidate>
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="John Smith"/>
+              </div>
+              <div class="form-field">
+                <label for="email">Email <span style="color:#999">*</span></label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required/>
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="How can we help you?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark" style="width:100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">Positivus</a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About us</a>
+        <a href="#services">Services</a>
+        <a href="#">Use Cases</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+      </nav>
+      <div class="footer-social">
+        <!-- LinkedIn -->
+        <a href="#" class="soc-icon" aria-label="LinkedIn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <!-- Twitter/X -->
+        <a href="#" class="soc-icon" aria-label="Twitter">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+        <!-- Facebook -->
+        <a href="#" class="soc-icon" aria-label="Facebook">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <hr class="footer-hr"/>
+
+    <div class="footer-mid">
+      <div class="footer-contact-info">
+        <h4>Contact us:</h4>
+        <p>
+          Email: info@positivus.com<br>
+          Phone: 555-567-8901<br>
+          Address: 1234 Main St<br>
+          Moonstone City, Stardust State 12345
+        </p>
+      </div>
+      <div class="footer-subscribe">
+        <h4>Subscribe to news</h4>
+        <div class="sub-form">
+          <input type="email" placeholder="Email" aria-label="Email for newsletter"/>
+          <button type="button" class="sub-btn">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-hr"/>
+
+    <div class="footer-bottom">
+      <p>&copy; 2024 Positivus. All Rights Reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <!-- ===================== JAVASCRIPT ===================== -->
+  <script>
+    // ===== HAMBURGER MENU =====
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    const mobileLinks = mobileNav.querySelectorAll('a');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Close on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileNav.classList.contains('open')) {
+        mobileNav.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // ===== ACCORDION =====
+    const accHeads = document.querySelectorAll('.acc-head');
+    accHeads.forEach(head => {
+      head.addEventListener('click', () => {
+        const isActive = head.classList.contains('active');
+        const icon = head.querySelector('.acc-icon');
+        const body = head.nextElementSibling;
+
+        // Close all
+        accHeads.forEach(h => {
+          h.classList.remove('active');
+          h.setAttribute('aria-expanded', 'false');
+          h.querySelector('.acc-icon').classList.remove('rotated');
+          h.nextElementSibling.classList.remove('open');
+        });
+
+        // Open clicked (if it was closed)
+        if (!isActive) {
+          head.classList.add('active');
+          head.setAttribute('aria-expanded', 'true');
+          icon.classList.add('rotated');
+          body.classList.add('open');
+        }
+      });
+    });
+
+    // ===== TESTIMONIALS SLIDER =====
+    (function() {
+      const slider = document.getElementById('tSlider');
+      const dotsContainer = document.getElementById('tDots');
+      const prevBtn = document.getElementById('tPrev');
+      const nextBtn = document.getElementById('tNext');
+
+      if (!slider) return;
+
+      const cards = slider.querySelectorAll('.t-card');
+      const total = cards.length;
+      let current = 0;
+      let itemsVisible = 2;
+
+      function getItemsVisible() {
+        return window.innerWidth < 1024 ? 1 : 2;
+      }
+
+      const maxIndex = () => Math.max(0, total - itemsVisible);
+
+      function buildDots() {
+        dotsContainer.innerHTML = '';
+        const numDots = maxIndex() + 1;
+        for (let i = 0; i <= maxIndex(); i++) {
+          const dot = document.createElement('button');
+          dot.className = 't-dot' + (i === current ? ' on' : '');
+          dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
+          dot.addEventListener('click', () => goTo(i));
+          dotsContainer.appendChild(dot);
+        }
+      }
+
+      function updateCardWidth() {
+        itemsVisible = getItemsVisible();
+        const gap = 50;
+        const wrapperWidth = slider.parentElement.offsetWidth;
+
+        if (itemsVisible === 1) {
+          cards.forEach(c => { c.style.width = wrapperWidth + 'px'; c.style.minWidth = wrapperWidth + 'px'; });
+          slider.style.gap = '30px';
+        } else {
+          const w = (wrapperWidth - gap) / 2;
+          cards.forEach(c => { c.style.width = w + 'px'; c.style.minWidth = w + 'px'; });
+          slider.style.gap = gap + 'px';
+        }
+      }
+
+      function goTo(index) {
+        current = Math.max(0, Math.min(index, maxIndex()));
+        const gap = itemsVisible === 1 ? 30 : 50;
+        const cardWidth = cards[0].offsetWidth;
+        slider.style.transform = `translateX(-${current * (cardWidth + gap)}px)`;
+
+        // Update dots
+        dotsContainer.querySelectorAll('.t-dot').forEach((d, i) => {
+          d.classList.toggle('on', i === current);
+        });
+      }
+
+      prevBtn.addEventListener('click', () => goTo(current - 1));
+      nextBtn.addEventListener('click', () => goTo(current + 1));
+
+      // Keyboard navigation
+      prevBtn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goTo(current - 1); } });
+      nextBtn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); goTo(current + 1); } });
+
+      // Touch swipe support
+      let touchStartX = 0;
+      let touchEndX = 0;
+      slider.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+      slider.addEventListener('touchend', e => {
+        touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (Math.abs(diff) > 50) {
+          diff > 0 ? goTo(current + 1) : goTo(current - 1);
+        }
+      });
+
+      // Auto-play
+      let autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5000);
+      slider.parentElement.addEventListener('mouseenter', () => clearInterval(autoTimer));
+      slider.parentElement.addEventListener('mouseleave', () => {
+        autoTimer = setInterval(() => goTo(current + 1 > maxIndex() ? 0 : current + 1), 5000);
+      });
+
+      function init() {
+        updateCardWidth();
+        buildDots();
+        goTo(0);
+      }
+
+      init();
+
+      let resizeTimer;
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          current = 0;
+          init();
+        }, 200);
+      });
+    })();
+
+    // ===== CONTACT FORM =====
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = contactForm.querySelector('#email').value;
+        if (!email || !email.includes('@')) {
+          alert('Please enter a valid email address.');
+          return;
+        }
+        const btn = contactForm.querySelector('button[type="submit"]');
+        const original = btn.textContent;
+        btn.textContent = 'Message Sent! ✓';
+        btn.style.background = '#B9FF66';
+        btn.style.color = '#191A23';
+        setTimeout(() => {
+          btn.textContent = original;
+          btn.style.background = '';
+          btn.style.color = '';
+          contactForm.reset();
+        }, 3000);
+      });
+    }
+
+    // ===== NEWSLETTER FORM =====
+    const subBtn = document.querySelector('.sub-btn');
+    const subInput = document.querySelector('.sub-form input');
+    if (subBtn && subInput) {
+      subBtn.addEventListener('click', () => {
+        if (subInput.value && subInput.value.includes('@')) {
+          subBtn.textContent = 'Subscribed! ✓';
+          setTimeout(() => {
+            subBtn.textContent = 'Subscribe';
+            subInput.value = '';
+          }, 3000);
+        } else {
+          subInput.style.borderColor = '#ff4444';
+          setTimeout(() => { subInput.style.borderColor = ''; }, 2000);
+        }
+      });
+    }
+
+    // ===== ACTIVE NAV ON SCROLL =====
+    const navLinks = document.querySelectorAll('.nav-links a[data-nav]');
+    const sections = ['home', 'services', 'about', 'process', 'team', 'testimonials', 'contact'];
+
+    function updateActiveNav() {
+      const scrollY = window.scrollY + 120;
+      let active = '';
+
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollY) active = id;
+      });
+
+      navLinks.forEach(link => {
+        const nav = link.getAttribute('data-nav');
+        const href = link.getAttribute('href').replace('#', '');
+        link.classList.toggle('active', href === active || nav === active);
+      });
+    }
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    updateActiveNav();
+
+    // ===== NAVBAR SHADOW ON SCROLL =====
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.style.boxShadow = window.scrollY > 10 ? '0 2px 20px rgba(25,26,35,0.12)' : 'none';
+    }, { passive: true });
+
+    // ===== SMOOTH REVEAL ON SCROLL =====
+    if ('IntersectionObserver' in window) {
+      const style = document.createElement('style');
+      style.textContent = `
+        .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+        .reveal.visible { opacity: 1; transform: none; }
+      `;
+      document.head.appendChild(style);
+
+      const revealEls = document.querySelectorAll(
+        '.service-card, .team-card, .acc-item, .case-item, .t-card, .hero-content, .section-intro'
+      );
+      revealEls.forEach(el => el.classList.add('reveal'));
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+      revealEls.forEach(el => observer.observe(el));
+    }
+  </script>
+</body>
+</html>
