@@ -29,7 +29,7 @@
 - [x] Accessibility: labels, `aria-*`, reduced-motion support
 - [x] `README.md` written
 - [x] Documentation (`Docs/`) created
-- [ ] Pushed to GitHub
+- [x] Pushed to GitHub
 - [ ] Submitted to DecodeLabs
 
 ---
@@ -62,7 +62,8 @@
 - [x] Submit the real website forms and confirm GET shows the data
 - [x] Confirm invalid email returns 422
 - [x] Update this file → mark Project 2 ✅
-- [ ] Push to GitHub / submit
+- [x] Pushed to GitHub
+- [ ] Submitted to DecodeLabs
 
 ---
 
@@ -91,7 +92,8 @@
 - [ ] (Optional) open `positivus.db` in DB Browser for SQLite
 - [x] Confirm `positivus.db` is gitignored (not uploaded)
 - [x] Update this file → mark Project 3 ✅
-- [ ] Push to GitHub / submit
+- [x] Pushed to GitHub
+- [ ] Submitted to DecodeLabs
 
 ---
 

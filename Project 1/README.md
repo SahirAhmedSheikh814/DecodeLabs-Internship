@@ -26,6 +26,14 @@ frameworks** — exactly as the project brief requires.
 
 ---
 
+## 🚀 Live Demo
+
+🌐 **Live site (Vercel):** https://decode-labs-internship-ten.vercel.app/
+
+> The Positivus website is deployed on **Vercel**.
+
+---
+
 ## 🗂️ Folder structure
 
 ```

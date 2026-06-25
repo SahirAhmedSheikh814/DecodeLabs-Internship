@@ -52,7 +52,7 @@
 | 📖 **Interactive API docs / admin** | https://sahirahmed814-positivus.hf.space/docs |
 | ❤️ **Health check** | https://sahirahmed814-positivus.hf.space/api/health |
 | 🤗 **Hugging Face Space** | https://huggingface.co/spaces/sahirahmed814/Positivus |
-| 🖥️ **Frontend (Vercel)** | _coming soon — added after deployment_ |
+| 🖥️ **Frontend (Vercel)** | https://decode-labs-internship-ten.vercel.app/ |
 
 ---
 

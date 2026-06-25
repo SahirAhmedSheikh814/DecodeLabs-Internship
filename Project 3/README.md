@@ -28,7 +28,7 @@ This folder contains **Project 3**: the complete full-stack application. The sam
 | Layer | Platform | Live URL |
 |---|---|---|
 | **Backend (API + database)** | **Hugging Face Spaces** (Docker, free tier) | **https://sahirahmed814-positivus.hf.space** |
-| **Frontend (website)** | Vercel | _coming soon — added after deployment_ |
+| **Frontend (website)** | Vercel | **https://decode-labs-internship-ten.vercel.app/** |
 
 **Backend quick links**
 - API root: https://sahirahmed814-positivus.hf.space

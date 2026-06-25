@@ -23,6 +23,15 @@ process it.
 
 ---
 
+## 🚀 Live Demo
+
+🌐 **Live frontend (Vercel):** https://decode-labs-internship-ten.vercel.app/
+
+> On the deployed site, `script.js` auto-selects the backend — using the live API
+> when served from Vercel and the local API when run on `localhost`.
+
+---
+
 ## 🗂️ Folder structure
 
 ```
